@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Genius Quest: AI-Powered IQ Test",
+  "description": "An interactive IQ testing tool that uses the Gemini API to generate unique and challenging questions across various cognitive domains. Test your logical, verbal, and spatial reasoning skills.",
+  "requestFramePermissions": []
+}
